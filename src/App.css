@@ -1,0 +1,87 @@
+body {
+  font-family: sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h1 {
+  color: #007bff;
+  margin-bottom: 1.5rem;
+}
+
+/* Estilo para a área da senha */
+.password-display {
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  word-break: break-all;
+  min-height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Estilos para o controle de tamanho e opções */
+.length-control, .options {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.length-control p {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* Estilo para o input de range */
+input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Estilo para as checkboxes */
+.options > div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.options label {
+  flex-grow: 1;
+  font-weight: bold;
+}
+
+/* Estilo para o botão */
+button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
